@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA 2026 | Roster Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="app-naivgation">
+        <div class="brand-title">TECHNOVA <span>2026</span></div>
+        <ul class="menu-list">
+            <li><a href="index.html" class="menu-link">Overview</a></li>
+            <li><a href="events.html" class="menu-link current-view">Registrations</a></li>
+            <li><a href="feedback.html" class="menu-link">Evaluation</a></li>
+        </ul>
+    </nav>
+
+    <main class="workspace-wrapper">
+        <div class="dual-column-layout">
+            <div class="content-panel">
+                <h2>Event Roster Entry</h2>
+                <div id="validation-feed" class="notification-box"></div>
+                
+                <form id="regform" style="margin-top: 1.2rem;">
+                    <div class="field-wrapper">
+                        <label>Participant Full Name</label>
+                        <input type="text" id="user-fullname" required placeholder="John Doe">
+                    </div>
+                    
+                    <div class="field-wrapper">
+                        <label>Secure Email Route</label>
+                        <input type="email" id="user-email" required placeholder="username@domain.edu">
+                    </div>
+
+                    <div class="field-wrapper">
+                        <label>Mobile Reference (10 Digits)</label>
+                        <input type="text" id="user-phone" required placeholder="9876543210">
+                    </div>
+
+                    <div class="field-wrapper">
+                        <label>University Identification Number</label>
+                        <input type="text" id="user-regid" required placeholder="e.g., 26TNV1092">
+                    </div>
+
+                    <div class="field-wrapper">
+                        <label>Target Technical Domain</label>
+                        <select id="target-event" required>
+                            <option value="">-- Choose Segment --</option>
+                            <option value="CodeFest">CodeFest (Individual Track)</option>
+                            <option value="Hackathon">Hackathon (Collaborative Matrix)</option>
+                            <option value="RoboWars">RoboWars (Closed Track)</option>
+                            <option value="MechanicalWars">MechanicalWars (Closed Track)</option>
+                            <option value="IOTWorkshop">IOTWorkshop (Closed Track)</option>
+                        </select>
+                    </div>
+
+                    <div class="field-wrapper hidden-element" id="team-scale-box">
+                        <label>Roster Ranks (2 - 4 operators)</label>
+                        <input type="number" id="team-headcount" min="2" max="4" placeholder="Total members count">
+                    </div>
+
+                    <button type="submit" class="action-trigger">Commit Registration</button>
+                </form>
+            </div>
+
+            <div class="content-panel">
+                <h2>Roster Registry Metric</h2>
+                <div class="summary-board">
+                    <h3>Verified Enrollments: <span id="metric-counter" style="color: var(--primary-hue);">0</span></h3>
+                    <div id="roster-manifest-view" style="margin-top: 1.2rem; font-size: 0.95rem; color: #4b5563;">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="matser-footer">
+        <p>Operations Command: support@technova2026.edu | Communications: +91 98765 43210</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
